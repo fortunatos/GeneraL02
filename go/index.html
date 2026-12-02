@@ -16,6 +16,21 @@
   <meta name="viewport"
         content="width=device-width, initial-scale=1.0, user-scalable=0"/>
 
+
+  <!-- Hash Title -->
+  <script>
+    var hash = window.location.hash;
+
+    if (hash.length > 0) {
+      hash = hash.substring(1);
+
+      var cleanHash = hash.replace(/[^a-zA-Z0-9\s]/g, '-');
+      cleanHash = cleanHash.replace(/\s+/g, '-');
+
+      document.title = 'aMeetMe: ' + cleanHash;
+    }
+  </script>
+
   <style>
 
     * {
