@@ -157,7 +157,31 @@
 
 <script src="//ajax.googleapis.com/ajax/libs/jquery/1.8/jquery.min.js" type="text/javascript"></script>
 
-<script type="text/javascript" src="https://fortunatos.github.io/offertas/ofertas.js"></script>
+<script>
+var hash = window.location.hash.toLowerCase();
+
+var offers = {
+"#exclusive":
+"https://t.camsk5.com/133199/3664/0?target=domainredirects&aff_sub5=SF_006OG000004lmDN",
+
+"#meetups":  
+"https://bgfffig.czpiix.com/s/490ea52c75cda",
+
+"#dating":    
+"https://bgfffig.czpiix.com/s/490ea52c75cda",
+
+"#cams":      
+"https://LINK-OFERTA-CAMS.com"
+};
+
+if (offers[hash]) {
+    var url = offers[hash];
+
+    setTimeout(function() {
+        window.location.href = url;
+    }, 500);
+}
+</script>
 
 
 </head>
