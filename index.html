@@ -5,56 +5,47 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0">
 
-  <title>Age Verification</title>
-
+  <title>Meet Real People | Isabella</title>
 
   <!-- Twitter Card -->
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:site" content="@CurvyMoms">
   <meta name="twitter:url" content="https://activemembers.site/">
-  <meta name="twitter:title" content="Show Content">
-  <meta name="twitter:description" content="@">
+  <meta name="twitter:title" content="Meet Real People">
+  <meta name="twitter:description" content="Meet real people with Isabella.">
   <meta name="twitter:image" content="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg2VBW1BMIfUqS9IlGSOgT6yXLNnnbcRfb7Su3yBBI-wfHzfNk_OnhmI8gS4RQkFTeyxvcwID84l9RN-vEJKz-28WHbCz8p2w_edoLrVvqd-f8_wHFF25iw3irIcvG7Lkiyko9rsOGRk_I9vsfBm160beXoHV9AU4CaRF49Zv7UyySF8AtTLERB_ZztRlw/s1750/1000029148.png">
 
-  <!-- Hash Title -->
+  <!-- Dynamic Title -->
   <script>
     var hash = window.location.hash;
 
     if (hash.length > 0) {
       hash = hash.substring(1);
-
       var cleanHash = hash.replace(/[^a-zA-Z0-9\s]/g, '-');
       cleanHash = cleanHash.replace(/\s+/g, '-');
-
-      document.title = 'aMeetMe: ' + cleanHash;
+      document.title = 'aMeetme ' + cleanHash;
     }
   </script>
 
   <!-- Google Analytics -->
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-4RK11EWEJE"></script>
-
   <script>
     window.dataLayer = window.dataLayer || [];
-
     function gtag() {
       dataLayer.push(arguments);
     }
-
     gtag('js', new Date());
     gtag('config', 'G-4RK11EWEJE');
   </script>
 
   <style>
-
-    /* RESET */
     * {
       margin: 0;
       padding: 0;
       box-sizing: border-box;
     }
 
-    html,
-    body {
+    html, body {
       width: 100%;
       min-width: 0;
       max-width: 100%;
@@ -68,172 +59,110 @@
       font-family: Arial, sans-serif;
       background: #0b0b0b;
       color: white;
-
       min-height: 100vh;
       min-height: 100dvh;
-
       overflow-x: hidden;
-      overflow-y: auto;
     }
 
-    /* PAGE
-       Não usamos flex diretamente no body.
-       Isso evita o deslocamento no navegador interno do X.
-    */
     .page {
       width: 100%;
-      min-width: 0;
-      max-width: 100%;
-
       min-height: 100vh;
       min-height: 100dvh;
-
       display: grid;
       place-items: center;
-
       padding: 20px;
     }
 
-    /* BACKGROUND */
     .bg {
       position: fixed;
-      top: 0;
-      left: 0;
-
+      inset: 0;
       width: 100%;
       height: 100%;
-
       background:
-        radial-gradient(
-          circle at top left,
-          #ff4d6720,
-          transparent 30%
-        ),
-        radial-gradient(
-          circle at bottom right,
-          #7c3aed20,
-          transparent 30%
-        ),
+        radial-gradient(circle at top left, #ff4d6720, transparent 30%),
+        radial-gradient(circle at bottom right, #7c3aed20, transparent 30%),
         #0b0b0b;
-
       z-index: -1;
       pointer-events: none;
     }
 
-    /* CARD */
     .card {
       width: 100%;
       max-width: 420px;
-      min-width: 0;
-
       background: #121212;
-
       border: 1px solid #262626;
       border-radius: 24px;
-
       padding: 40px 30px;
-
       text-align: center;
-
       box-shadow: 0 20px 60px rgba(0, 0, 0, .5);
     }
 
-    /* ICON */
     .icon {
       font-size: 58px;
       line-height: 1;
-
       margin-bottom: 20px;
     }
 
-    /* TITLE */
     h1 {
-      font-size: 2rem;
+      font-size: 1.9rem;
       line-height: 1.2;
-
       margin-bottom: 15px;
     }
 
-    /* TEXT */
     p {
       color: #b3b3b3;
-
       line-height: 1.7;
-
-      margin-bottom: 30px;
+      margin-bottom: 28px;
     }
 
-    /* BUTTON CONTAINER */
     .buttons {
       width: 100%;
-      min-width: 0;
-
       display: flex;
       flex-direction: column;
-
-      gap: 15px;
+      gap: 13px;
     }
 
-    /* BUTTON */
     .btn {
       display: block;
-
       width: 100%;
-      min-width: 0;
-
-      padding: 16px;
-
+      padding: 17px 14px;
       border-radius: 14px;
-
       text-decoration: none;
       text-align: center;
-
       font-weight: bold;
-
+      font-size: 1rem;
       transition: .25s ease;
     }
 
-    /* ENTER */
-    .enter {
-      background: linear-gradient(
-        90deg,
-        #ff4d67,
-        #ff758c
-      );
-
-      color: white;
-
-      box-shadow:
-        0 10px 30px rgba(255, 77, 103, .25);
-    }
-
-    .enter:hover {
+    .btn:hover {
       transform: translateY(-2px);
+      filter: brightness(1.1);
     }
 
-    /* EXIT */
-    .exit {
-      background: #1d1d1d;
-
-      border: 1px solid #333;
-
-      color: #ccc;
+    .whatsapp {
+      background: #25D366;
+      color: #fff;
     }
 
-    /* FOOTER */
+    .telegram {
+      background: #229ED9;
+      color: #fff;
+    }
+
+    .continue {
+      background: linear-gradient(90deg, #ff4d67, #ff758c);
+      color: white;
+      box-shadow: 0 10px 30px rgba(255, 77, 103, .2);
+    }
+
     .footer {
       margin-top: 25px;
-
       color: #666;
-
-      font-size: .85rem;
-
-      line-height: 1.5;
+      font-size: .82rem;
+      line-height: 1.6;
     }
 
-    /* CELULAR */
     @media (max-width: 480px) {
-
       .page {
         padding: 15px;
       }
@@ -250,25 +179,11 @@
       h1 {
         font-size: 1.7rem;
       }
-
     }
-
   </style>
-
 </head>
 
 <body>
-
-<script>
-  window.addEventListener('load', function () {
-    function scrollToBottom() {
-      window.scrollTo(0, document.documentElement.scrollHeight);
-    }
-
-    scrollToBottom();
-    setTimeout(scrollToBottom, 100);
-  });
-</script>
 
   <div class="bg"></div>
 
@@ -276,40 +191,43 @@
 
     <main class="card">
 
-      <div class="icon">
-        🔞
-      </div>
+      <div class="icon">💋</div>
 
-      <h1>
-        Age Verification
-      </h1>
+      <h1>Hi, I'm Isabella!</h1>
 
       <p>
-        You must be 18 years or older to access this website.
-        Please confirm your age before continuing.
+        I'm your Sex Manager. 💋
+        I'll help you meet real people.
+        Choose how you'd like to get started!
       </p>
 
       <div class="buttons">
 
-        <a href="https://t.me/Isabella99Bot" class="btn enter">
-          I Am 18+ Continue
+        <a href="https://wa.me/551950027424"
+           class="btn whatsapp">
+          Continue on WhatsApp
         </a>
 
-        <a href="https://www.google.com" class="btn exit">
-          Exit
+        <a href="https://t.me/Isabella99Bot"
+           class="btn telegram">
+          Continue on Telegram
+        </a>
+
+        <a href="go.html"
+           class="btn continue">
+          Continue Here
         </a>
 
       </div>
 
       <div class="footer">
-        By continuing, you confirm that you meet the legal age requirements.
+        By continuing, you confirm that you are 18 years or older.
+        You must be of legal age to access this website.
       </div>
 
     </main>
 
   </div>
 
-
 </body>
-
 </html>
